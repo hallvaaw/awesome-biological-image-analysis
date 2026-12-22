@@ -198,6 +198,7 @@ budding cells from bright-field stacks.
 - [Neurite](https://github.com/adalca/neurite) - Neural networks toolbox focused on medical image analysis.
 - [Nd2reader](https://github.com/Open-Science-Tools/nd2reader) - A pure-Python package that reads images produced by NIS Elements 4.0+.
 - [OAD](https://github.com/zeiss-microscopy/OAD) - Collection of tools and scripts useful to automate microscopy workflows in ZEN Blue using Python and Open Application Development tools.
+- [Panel design tools](https://github.com/suyogpathare/panel-design-tools) - Free web tools for multiplexed tissue imaging: antibody panel design, methods and channel metadata with an MCMICRO markers.csv export, and MITI metadata checks.
 - [Pycytominer](https://github.com/cytomining/pycytominer) - Data processing functions for profiling perturbations.
 - [Pyotf](https://github.com/david-hoffman/pyotf) - A simulation software package for modelling optical transfer functions (OTF)/point spread functions (PSF) of optical microscopes written in Python.
 - [PyScratch](https://bitbucket.org/vladgaal/pyscratch_public.git/src) - Open source tool that autonomously performs quantitative analysis of in vitro scratch assays.
